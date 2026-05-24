@@ -44,3 +44,16 @@ class JawSlime(Slime):
             print("is_aggressive must be a boolean")
             value = False
         self._is_aggressive = value
+
+    def _get_numeric_attributes(self):
+        return [self._size, self._bite_strength, self._jaw_size]
+
+    def _get_string_attributes(self):
+        return [self._name]
+
+    def _get_boolean_attributes(self):
+        return [self._is_aggressive]
+
+    def describe(self):
+        aggressive = "aggressive" if self._is_aggressive else "calm"
+        return f"{self._name} is a {aggressive} JawSlime with a jaw size of {self._jaw_size} and bite strength of {self._bite_strength}"
