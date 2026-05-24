@@ -37,3 +37,10 @@ class Laboratory:
         slime = JawSlime(name, size, bite_strength, jaw_size, is_aggressive)
         self._register(slime)
         return slime
+    
+    def create_void_slime(self, name, size, void_energy, is_consuming, mass, pull_strength):
+        # creates a void slime with a black hole and adds it to the experiments
+        bh = BlackHole(mass, pull_strength)
+        slime = VoidSlime(name, size, void_energy, is_consuming, bh)
+        self._register(slime)
+        return slime
