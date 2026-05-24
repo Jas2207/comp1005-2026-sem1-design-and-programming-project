@@ -98,3 +98,33 @@ class slime (ABC):
     def describe(self):
         # returns a description of the slime
         pass    
+
+    def calculate_power(self):
+        """Calculate and update the slime power level."""
+        power = self._initial_power
+ 
+        # add all numeric attributes
+        for num in self._get_numeric_attributes():
+            power += num
+ 
+        # average the string char values and multiply by pi
+        strings = self._get_string_attributes()
+        if strings:
+            total = 0
+            count = 0
+            for s in strings:
+                for ch in s:
+                    total += ord(ch)
+                    count += 1
+            if count > 0:
+                power += (total / count) * math.pi
+ 
+        # double if true, halve if false
+        for b in self._get_boolean_attributes():
+            if b:
+                power *= 2
+            else:
+                power /= 2
+ 
+        self._power = round(power, 2)
+        return self._power
