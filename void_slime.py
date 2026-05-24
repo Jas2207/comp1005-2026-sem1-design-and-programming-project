@@ -49,3 +49,16 @@ class VoidSlime(Slime):
     def total_power(self):
         # combines slime power with black hole crush rating
         return round(self._power + self._black_hole.crush_rating(), 2)
+
+    def _get_numeric_attributes(self):
+        return [self._size, self._void_energy]
+
+    def _get_string_attributes(self):
+        return [self._name]
+
+    def _get_boolean_attributes(self):
+        return [self._is_consuming]
+
+    def describe(self):
+        consuming = "consuming" if self._is_consuming else "dormant"
+        return f"{self._name} is a {consuming} VoidSlime with void energy of {self._void_energy} and black hole [{self._black_hole}]"
