@@ -22,7 +22,7 @@ class slime (ABC):
     def __init__(self, name: str, size: float, initial_power: float = 5.0) -> None:
         """Initialise a Slime with a unique ID, name, size, and base power.
  
-        Args:
+        Arguments:
             name: The display name of the slime.
             size: The physical size of the slime (must be positive).
             initial_power: The starting power level used in calculations.
@@ -35,3 +35,45 @@ class slime (ABC):
         self._power: float = initial_power
         self._volatility: float = round(random.uniform(0, 10), 2)
 
+
+ #properties
+
+    @property
+    def slime_id(self):
+        """Return the slime ID."""
+        return self._id
+ 
+    @property
+    def name(self):
+        """Return the slime name."""
+        return self._name
+ 
+    @name.setter
+    def name(self, value):
+        if not isinstance(value, str):
+            print("Name must be a string")
+            value = "Unknown"
+        self._name = value
+ 
+    @property
+    def size(self):
+        """Return the slime size."""
+        return self._size
+ 
+    @size.setter
+    def size(self, value):
+        if not isinstance(value, (int, float)) or value <= 0:
+            print("Size must be a positive number")
+            value = 1.0
+        self._size = float(value)
+ 
+    @property
+    def volatility(self):
+        """Return the volatility level."""
+        return self._volatility
+ 
+    @property
+    def power(self):
+        """Return the current power level."""
+        return self._power
+    
