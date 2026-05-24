@@ -52,3 +52,9 @@ class Laboratory:
         for slime_id, slime in self._experiments.items():
             result += f"  {type(slime).__name__} | ID: {slime_id} | Name: {slime.name}\n"
         return result
+    
+    def _explode(self, slime_a, slime_b):
+        # destroys both slimes and removes them from the lab
+        del self._experiments[slime_a.slime_id]
+        del self._experiments[slime_b.slime_id]
+        return f"EXPLOSION! {slime_a.name} and {slime_b.name} have been destroyed."
