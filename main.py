@@ -39,3 +39,43 @@ print(f"Power after calculation: {s1.power}")
 
 s2 = TestSlime("Blobby", 2.0)
 print(s2)
+
+#-------------------------------------------------------
+
+from jaw_slime import JawSlime
+from void_slime import VoidSlime
+from black_hole import BlackHole
+
+
+# milestone 1 - testing base slime through JawSlime
+print("--- Milestone 1 ---")
+
+j1 = JawSlime("Chomper", 3.5, 8.0, 4.0, True)
+print(j1)
+j1.calculate_power()
+print(f"Power after calculation: {j1.power}")
+print(j1.describe())
+
+# milestone 2 - testing JawSlime
+print("\n--- Milestone 2 - JawSlime ---")
+
+j2 = JawSlime("Gnasher", 2.0, 5.0, 3.0, False)
+print(j2)
+j2.calculate_power()
+print(f"Power after calculation: {j2.power}")
+print(j2.describe())
+
+# milestone 2 - testing VoidSlime and BlackHole
+print("\n--- Milestone 2 - VoidSlime ---")
+
+bh = BlackHole(5.0, 3.0)
+print(bh)
+
+v1 = VoidSlime("Voidus", 4.0, 2.5, True, bh)
+print(v1)
+v1.calculate_power()
+print(f"Power after calculation: {v1.power}")
+print(v1.describe())
+print(f"Fed black hole: {v1.feed_black_hole()}")
+print(f"Total power: {v1.total_power()}")
+print(f"Black hole after feeding: {bh}")
