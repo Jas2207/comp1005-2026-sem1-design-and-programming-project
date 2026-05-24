@@ -66,3 +66,11 @@ class Laboratory:
         if isinstance(slime, VoidSlime):
             bh = BlackHole(slime.black_hole.mass, slime.black_hole.pull_strength)
             return VoidSlime(slime.name + "-Clone", slime.size, slime.void_energy, slime.is_consuming, bh)
+        
+    def _replicate(self, slime_a, slime_b):
+        import random
+        # randomly picks a parent and clones it
+        parent = random.choice([slime_a, slime_b])
+        child = self._clone(parent)
+        self._register(child)
+        return f"REPLICATION! {parent.name} replicated. New slime ID: {child.slime_id}."
