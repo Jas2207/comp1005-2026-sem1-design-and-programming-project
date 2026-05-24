@@ -128,3 +128,9 @@ class slime (ABC):
  
         self._power = round(power, 2)
         return self._power
+    
+    def __str__(self):
+        return f"{type(self).__name__} | ID: {self._id} | Name: {self._name} | Size: {self._size} | Volatility: {self._volatility} | Power: {self._power}"
+ 
+    def __repr__(self):
+        return f"{type(self).__name__}(id={self._id}, name={self._name}, power={self._power})"
