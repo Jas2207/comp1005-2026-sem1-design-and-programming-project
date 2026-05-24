@@ -11,3 +11,41 @@ class VoidSlime(Slime):
         self.void_energy = void_energy
         self.is_consuming = is_consuming
         self._black_hole = black_hole
+
+    @property
+    def void_energy(self):
+        return self._void_energy
+
+    @void_energy.setter
+    def void_energy(self, value):
+        if not isinstance(value, (int, float)) or value < 0:
+            print("Void energy must be a positive number")
+            value = 1.0
+        self._void_energy = float(value)
+
+    @property
+    def is_consuming(self):
+        return self._is_consuming
+
+    @is_consuming.setter
+    def is_consuming(self, value):
+        if not isinstance(value, bool):
+            print("is_consuming must be a boolean")
+            value = False
+        self._is_consuming = value
+
+    @property
+    def black_hole(self):
+        return self._black_hole
+    
+
+    def feed_black_hole(self):
+        # feeds void energy into the black hole to grow it
+        if self._is_consuming:
+            self._black_hole.grow(self._void_energy)
+            return self._void_energy
+        return 0.0
+
+    def total_power(self):
+        # combines slime power with black hole crush rating
+        return round(self._power + self._black_hole.crush_rating(), 2)
