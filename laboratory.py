@@ -58,3 +58,11 @@ class Laboratory:
         del self._experiments[slime_a.slime_id]
         del self._experiments[slime_b.slime_id]
         return f"EXPLOSION! {slime_a.name} and {slime_b.name} have been destroyed."
+
+    def _clone(self, slime):
+        # creates a copy of the given slime
+        if isinstance(slime, JawSlime):
+            return JawSlime(slime.name + "-Clone", slime.size, slime.bite_strength, slime.jaw_size, slime.is_aggressive)
+        if isinstance(slime, VoidSlime):
+            bh = BlackHole(slime.black_hole.mass, slime.black_hole.pull_strength)
+            return VoidSlime(slime.name + "-Clone", slime.size, slime.void_energy, slime.is_consuming, bh)
