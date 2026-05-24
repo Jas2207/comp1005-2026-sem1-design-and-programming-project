@@ -74,3 +74,25 @@ class Laboratory:
         child = self._clone(parent)
         self._register(child)
         return f"REPLICATION! {parent.name} replicated. New slime ID: {child.slime_id}."
+
+    def interact(self, id_a, id_b):
+        import random
+        # check both slimes exist in the lab
+        if id_a not in self._experiments:
+            print(f"Slime {id_a} not found")
+            return
+        if id_b not in self._experiments:
+            print(f"Slime {id_b} not found")
+            return
+
+        slime_a = self._experiments[id_a]
+        slime_b = self._experiments[id_b]
+
+        # explosion chance is based on average volatility of both slimes
+        explosion_chance = (slime_a.volatility + slime_b.volatility) / 20
+        roll = random.random()
+
+        if roll < explosion_chance:
+            return self._explode(slime_a, slime_b)
+        else:
+            return self._replicate(slime_a, slime_b)
