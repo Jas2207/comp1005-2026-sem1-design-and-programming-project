@@ -44,3 +44,11 @@ class Laboratory:
         slime = VoidSlime(name, size, void_energy, is_consuming, bh)
         self._register(slime)
         return slime
+    
+    def __str__(self):
+        if not self._experiments:
+            return f"Laboratory '{self._lab_name}' has no experiments."
+        result = f"Laboratory '{self._lab_name}':\n"
+        for slime_id, slime in self._experiments.items():
+            result += f"  {type(slime).__name__} | ID: {slime_id} | Name: {slime.name}\n"
+        return result
