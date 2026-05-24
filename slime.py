@@ -40,12 +40,12 @@ class slime (ABC):
 
     @property
     def slime_id(self):
-        """Return the slime ID."""
+        #Return the slime ID.
         return self._id
  
     @property
     def name(self):
-        """Return the slime name."""
+        #Return the slime name.
         return self._name
  
     @name.setter
@@ -57,7 +57,7 @@ class slime (ABC):
  
     @property
     def size(self):
-        """Return the slime size."""
+        #Return the slime size.
         return self._size
  
     @size.setter
@@ -69,11 +69,32 @@ class slime (ABC):
  
     @property
     def volatility(self):
-        """Return the volatility level."""
+        #Return the volatility level.
         return self._volatility
  
     @property
     def power(self):
-        """Return the current power level."""
+        #Return the current power level.
         return self._power
-    
+
+#Abstract Methods
+
+    @abstractmethod
+    def _get_numeric_attributes(self):
+        # returns list of numeric attributes for power calc
+        pass
+ 
+    @abstractmethod
+    def _get_string_attributes(self):
+        # returns list of string attributes for power calc
+        pass
+ 
+    @abstractmethod
+    def _get_boolean_attributes(self):
+        # returns list of boolean attributes for power calc
+        pass
+ 
+    @abstractmethod
+    def describe(self):
+        # returns a description of the slime
+        pass    
