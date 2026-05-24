@@ -11,7 +11,7 @@ import math
 import random 
 from abc import ABC, abstractmethod 
 
-class slime (ABC):
+class Slime (ABC):
     """A volatile slime entity is represented by an abstract base class.
     This class must be inherited by all specialised slime types in order to implement
     the approaches that are abstract. controls power, volatility, size, ID, and name.
