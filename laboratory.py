@@ -1,0 +1,33 @@
+from jaw_slime import JawSlime
+from void_slime import VoidSlime
+from black_hole import BlackHole
+
+
+class Laboratory:
+    """A laboratory that stores and manages slime experiments."""
+
+    def __init__(self, lab_name):
+        """Initialise the laboratory with an empty experiments dictionary."""
+        self.lab_name = lab_name
+        self._experiments = {}
+
+    @property
+    def lab_name(self):
+        """Return the lab name."""
+        return self._lab_name
+
+    @lab_name.setter
+    def lab_name(self, value):
+        if not isinstance(value, str):
+            print("Lab name must be a string")
+            value = "Unknown Lab"
+        self._lab_name = value
+
+    @property
+    def experiments(self):
+        """Return the experiments dictionary."""
+        return self._experiments
+
+    def _register(self, slime):
+        # adds a slime to the experiments dictionary
+        self._experiments[slime.slime_id] = slime
