@@ -31,3 +31,9 @@ class Laboratory:
     def _register(self, slime):
         # adds a slime to the experiments dictionary
         self._experiments[slime.slime_id] = slime
+
+    def create_jaw_slime(self, name, size, bite_strength, jaw_size, is_aggressive):
+        # creates a jaw slime and adds it to the experiments
+        slime = JawSlime(name, size, bite_strength, jaw_size, is_aggressive)
+        self._register(slime)
+        return slime
