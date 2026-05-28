@@ -1,83 +1,83 @@
-"""
-Filename: main.py
-Description: 
-Author: 
-AU Username: 
-GitHub Classroom Username: 
+# """
+# Filename: main.py
+# Description: 
+# Author: 
+# AU Username: 
+# GitHub Classroom Username: 
 
-This is my own work as defined by the Adelaide University's Academic Misconduct Policy.
-"""
-#milestone1 - demo ---------------------------------------
+# This is my own work as defined by the Adelaide University's Academic Misconduct Policy.
+# """
+# #milestone1 - demo ---------------------------------------
 
-from slime import Slime
+# from slime import Slime
 
-class TestSlime(Slime):
+# class TestSlime(Slime):
 
-    def _get_numeric_attributes(self):
-        return [self._size]
+#     def _get_numeric_attributes(self):
+#         return [self._size]
 
-    def _get_string_attributes(self):
-        return [self._name]
+#     def _get_string_attributes(self):
+#         return [self._name]
 
-    def _get_boolean_attributes(self):
-        return []
+#     def _get_boolean_attributes(self):
+#         return []
 
-    def describe(self):
-        return f"A basic slime called {self._name}"
-
-
-# milestone 1 - testing base slime
-print("\n--- Milestone 1 ONLY ---")
-
-s1 = TestSlime("Gloop", 3.5)
-print(s1)
-print(s1.describe())
-
-s1.calculate_power()
-print(f"Power after calculation: {s1.power}")
-
-s2 = TestSlime("Blobby", 2.0)
-print(s2)
-
-#milestone 2 - demo ---------------------------------------
-
-from jaw_slime import JawSlime
-from void_slime import VoidSlime
-from black_hole import BlackHole
+#     def describe(self):
+#         return f"A basic slime called {self._name}"
 
 
-# milestone 1 - testing base slime through JawSlime
-print("\n--- Milestone 1 ---")
+# # milestone 1 - testing base slime
+# print("\n--- Milestone 1 ONLY ---")
 
-j1 = JawSlime("Chomper", 3.5, 8.0, 4.0, True)
-print(j1)
-j1.calculate_power()
-print(f"Power after calculation: {j1.power}")
-print(j1.describe())
+# s1 = TestSlime("Gloop", 3.5)
+# print(s1)
+# print(s1.describe())
 
-# milestone 2 - testing JawSlime
-print("\n--- Milestone 2 - JawSlime ---")
+# s1.calculate_power()
+# print(f"Power after calculation: {s1.power}")
 
-j2 = JawSlime("Gnasher", 2.0, 5.0, 3.0, False)
-print(j2)
-j2.calculate_power()
-print(f"Power after calculation: {j2.power}")
-print(j2.describe())
+# s2 = TestSlime("Blobby", 2.0)
+# print(s2)
 
-# milestone 2 - testing VoidSlime and BlackHole
-print("\n--- Milestone 2 - VoidSlime ---")
+# #milestone 2 - demo ---------------------------------------
 
-bh = BlackHole(5.0, 3.0)
-print(bh)
+# from jaw_slime import JawSlime
+# from void_slime import VoidSlime
+# from black_hole import BlackHole
 
-v1 = VoidSlime("Voidus", 4.0, 2.5, True, bh)
-print(v1)
-v1.calculate_power()
-print(f"Power after calculation: {v1.power}")
-print(v1.describe())
-print(f"Fed black hole: {v1.feed_black_hole()}")
-print(f"Total power: {v1.total_power()}")
-print(f"Black hole after feeding: {bh}")
+
+# # milestone 1 - testing base slime through JawSlime
+# print("\n--- Milestone 1 ---")
+
+# j1 = JawSlime("Chomper", 3.5, 8.0, 4.0, True)
+# print(j1)
+# j1.calculate_power()
+# print(f"Power after calculation: {j1.power}")
+# print(j1.describe())
+
+# # milestone 2 - testing JawSlime
+# print("\n--- Milestone 2 - JawSlime ---")
+
+# j2 = JawSlime("Gnasher", 2.0, 5.0, 3.0, False)
+# print(j2)
+# j2.calculate_power()
+# print(f"Power after calculation: {j2.power}")
+# print(j2.describe())
+
+# # milestone 2 - testing VoidSlime and BlackHole
+# print("\n--- Milestone 2 - VoidSlime ---")
+
+# bh = BlackHole(5.0, 3.0)
+# print(bh)
+
+# v1 = VoidSlime("Voidus", 4.0, 2.5, True, bh)
+# print(v1)
+# v1.calculate_power()
+# print(f"Power after calculation: {v1.power}")
+# print(v1.describe())
+# print(f"Fed black hole: {v1.feed_black_hole()}")
+# print(f"Total power: {v1.total_power()}")
+# print(f"Black hole after feeding: {bh}")
 
 #milestone 3 - demo ---------------------------------------
 
