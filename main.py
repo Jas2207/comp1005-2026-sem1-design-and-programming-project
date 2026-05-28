@@ -107,7 +107,7 @@ print(j2.describe())
 
 # milestone 2 - testing VoidSlime and BlackHole
 print("\n--- Milestone 2 - VoidSlime ---")
-    
+
 bh = BlackHole(5.0, 3.0)
 print(bh)
 
@@ -133,7 +133,6 @@ s4 = lab.create_void_slime("Abyss", 4.5, 2.0, False, 3.0, 2.0)
 
 # show the full catalogue
 print(lab)
-
 # calculate power for all slimes
 s1.calculate_power()
 s2.calculate_power()
