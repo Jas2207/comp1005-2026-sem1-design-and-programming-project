@@ -99,7 +99,7 @@ print(j1.describe())
 # milestone 2 - testing JawSlime
 print("\n--- Milestone 2 - JawSlime ---")
 
-j2 = JawSlime("Gnasher", 2.0, 5.0, 3.0, False)
+j2 = JawSlime("Teether", 2.0, 5.0, 3.0, False)
 print(j2)
 j2.calculate_power()
 print(f"Power after calculation: {j2.power}")
@@ -107,7 +107,7 @@ print(j2.describe())
 
 # milestone 2 - testing VoidSlime and BlackHole
 print("\n--- Milestone 2 - VoidSlime ---")
-
+    
 bh = BlackHole(5.0, 3.0)
 print(bh)
 
