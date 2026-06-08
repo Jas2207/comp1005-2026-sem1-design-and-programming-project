@@ -131,7 +131,7 @@ s2 = lab.create_jaw_slime("Muncher", 2.5, 4.0, 2.0, False)
 s3 = lab.create_void_slime("Darkness", 5.0, 3.0, True, 6.0, 4.0)
 s4 = lab.create_void_slime("Abyss", 4.5, 2.0, False, 3.0, 2.0)
 
-# show the full catalogue
+# show the full
 print(lab)
 # calculate power for all slimes
 s1.calculate_power()
