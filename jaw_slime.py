@@ -2,8 +2,7 @@
 from slime import Slime
 
 
-# Create a new class called JawSlime
-# This class inherits from the Slime class
+
 class JawSlime(Slime):
 
     # Short description of the class

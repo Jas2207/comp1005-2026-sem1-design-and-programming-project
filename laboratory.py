@@ -164,8 +164,7 @@ class Laboratory:
         # gets slime B object from the dictionary
         slime_b = self._experiments[id_b]
 
-        # calculates the chance of explosion
-        # volatility values are added together and divided by 20
+
         explosion_chance = (slime_a.volatility + slime_b.volatility) / 20
         
         # generates a random decimal number between 0 and 1

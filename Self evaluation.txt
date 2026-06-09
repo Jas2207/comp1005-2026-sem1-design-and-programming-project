@@ -1,0 +1,35 @@
+Self-Evaluation 
+
+Criterion 1 - Object Oriented Design
+Grade: Distinction
+There is proper object-oriented design in my application. Encapsulation is used in making all attributes private and using properties and setters for accessing them. Abstraction is used as Slime is made to be an abstract class and cannot be instantiated. Inheritance is used as both JawSlime and VoidSlime inherit from Slime class. Polymorphism is used as the two sub-classes implement describe method differently. Proper relationships are applied as inheritance in Slime and its children, composition in VoidSlime and BlackHole, and association between Laboratory and slimes.
+
+Criterion 2 - Functionality
+Grade: Distinction
+The logic is fully applied for all the requirements of the application. All operations are implemented in a correct manner according to the rules in spec including calculating powers from initial powers, numerics, adding numerics of characters in string and then multiplying them by Pi, and doubling or halving Boolean values. Slimes are correctly stored in dictionary in Laboratory based on ID, generated through factory functions, and processed as explosions/replication if volatile.
+
+Criterion 3 - Version Control
+Grade: Distinction
+I made over 20 commits throughout the project. Each commit was made after completing a functional component such as adding a class or method. Commit messages are full sentences beginning with a capital letter and ending in a full stop. Each commit contains between 50 and 100 changed lines and accurately reflects what was changed in that commit.
+
+Criterion 4 - Code Style
+Grade: Distinction
+The source code follows the formatting rules as per PEP 8 specification. Classes are defined in separate modules. No dead codes exist in the project. The names of the functions define their behavior: for example calculate_power(), feed_black_hole() and create_jaw_slime(). Each parameter is used in a meaningful manner within the function.
+
+Criterion 5 - Comments and Documentation
+Grade: Distinction
+All classes have description docstrings defining their functionality. All the methods have either docstrings or comments describing what they accomplish. Comments clarify the purpose of certain code sections without reproducing the code content. For instance the calculations of the power follow certain rules as mentioned in comments above the corresponding line. Comments are written in full sentences starting from capital letters.
+
+Criterion 6 - Testing
+Grade: High Distinction
+I created a test suite with Pytest containing unit tests for all five classes. Unit tests ensure that each object behaves as intended and outputs the right results. The main file acts as the integration test, demonstrating that everything works together correctly. Fixtures are created in conftest.py and used by all tests. The test suite has covered 95 percent of all the source files, except main.py, which is a demo file.
+
+Criterion 7 - Self Evaluation
+Grade: Distinction
+It is clear that I have determined the grade band for all criteria evaluated here. For all criteria, I am able to map out how I have fulfilled the respective rubric requirements in code. Some of the design choices made, which include choosing composition instead of adding attributes between VoidSlime and BlackHole and having an abstract base class to maintain uniformity, will be highlighted.
+
+
+
+
+
+
